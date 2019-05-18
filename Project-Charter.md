@@ -1,6 +1,6 @@
 Welcome to the Project-Milestone-01 wiki!
 # Project Charter
-## Project Title: ##  A Guide to Project Management
+## Project Title:   A Guide to Project Management
 ## Project Start Date:05/16/2019                 Projected Finish Date:
 ## Budget Information: Self Funded
 ## Project Manager: Name:VenkataSandeep Katrevula, phone:+1 6605280106  , e-mail:s534965@nwmissouri.edu
