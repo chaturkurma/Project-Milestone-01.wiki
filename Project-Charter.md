@@ -11,8 +11,8 @@ Welcome to the Project-Milestone-01 wiki!
  <table class="table table-dark">
                          
 <tr> 
-<th>Role</th>
 <th>Name</th>
+<th>Role</th>
 <th>Organization/Position</th>
 <th>Contact Information</th>
 </tr>
